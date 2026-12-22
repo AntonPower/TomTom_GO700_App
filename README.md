@@ -52,8 +52,6 @@ Kabel abziehen, TomTom starten, auf die Karte tippen, im Hauptmenü zur letzten 
 
 Beim Beenden schreibt das Programm die Ergebnisse nach `testapp/ergebnis.txt` auf dem TomTom. Die Position steht nicht darin, nur ob eine gefunden wurde.
 
-Fehlernummern bei Ton und Mikrofon: Tausender = Schritt (1 Start, 2 Wiedergabe, 3 Mikrofon öffnen, 4 Puffer, 5 Einblenden, 6 Aufnahme starten, 7 Position, 8 Datei anlegen, 9 Datei schreiben), Rest = Linux-Fehlernummer.
-
 ## Knopfcodes
 
 Am Gerät abgeglichen (22.12.2026):
