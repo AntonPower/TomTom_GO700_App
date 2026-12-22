@@ -6,7 +6,7 @@ Eigene Programme auf dem TomTom GO 700 ausführen, einem älteren Navigationsger
 
 ![Menü, Ton, Mikrofon, GPS und System](docs/screenshots.png)
 
-*Bilder aus dem Simulator, Version 6. Die Messwerte und die Position sind erfunden; die Mikrofonseite sieht inzwischen anders aus.*
+*Bilder aus dem Simulator, Version 6. Die Messwerte und die Position sind erfunden;.*
 
 ## Das Gerät
 
