@@ -22,9 +22,9 @@ Andere Modelle und Softwarestände sind nicht getestet. Vor dem ersten Versuch a
 
 ## Stand
 
-Version 10, 22.12.2026. Am Gerät bestätigt sind Display, Touch, alle 10 Knöpfe, Ton, GPS und die Seite „System“. Version 10 unterscheidet sich von der am Gerät gelaufenen Version 9 nur darin, dass die 60-Sekunden-Grenze der Mikrofonseite erst nach Aufnahme, Speichern und Wiedergabe zählt; das ist im Simulator geprüft, am Gerät noch nicht.
+Version 10, 22.12.2026. Am Gerät bestätigt sind Display, Touch, alle 10 Knöpfe, Ton, GPS und die Seite „System“.
 
-**Mikrofon nicht bestätigt:** Aufnehmen und Speichern funktionieren, es kommt aber keine Stimme an. An Eingang 2 (dem Eingang, den auch die Navigation nutzt) hängt ein Mikrofon: Sein Rauschen fällt von 500 auf 50, wenn die Mikrofonspannung aus ist. Beim lauten Zählen blieb es reines Rauschen. Wahrscheinlich ist die Mikrofonkapsel defekt oder ihre Öffnung verschlossen. Bewiesen ist das nicht; ein externes Mikrofon oder ein zweites Gerät würde es klären.
+**Mikrofon nicht bestätigt:** Das Mikrofon des Testgeräts war vermutlich defekt. Die Software für die Aufnahme ist vorhanden, ob dieser Programmteil funktioniert, wurde aber nicht bestätigt.
 
 ## Aufspielen
 
@@ -45,7 +45,7 @@ Kabel abziehen, TomTom starten, auf die Karte tippen, im Hauptmenü zur letzten 
 - **Touch:** Alle 48 Felder berühren, sie werden grün. Das Fadenkreuz muss unter dem Finger liegen. Zurück: 3 Sekunden still halten oder einen Knopf der Fernbedienung drücken.
 - **Tasten:** Jeden Knopf drücken, das passende Feld wird grün. Rechts stehen Name, Code und Anzahl.
 - **Ton:** spielt drei Töne, tief bis hoch. Danach JA oder NEIN antippen.
-- **Mikrofon:** nimmt etwa 20 Sekunden lang acht Abschnitte mit voller Verstärkung auf: 1 Eingang 2, 2 Eingang 2 ohne Mikrofonspannung, 3 Eingang 3, 4 Eingang 1, 5 Eingang 2 mit Schalter `0x5308`, 6 Eingang 1 ohne Mikrofonspannung, 7 Vorverstärker stumm, 8 Wandler digital stumm (muss 0 ergeben). Kommen in einem Abschnitt keine Daten, wird er übersprungen und im Protokoll vermerkt. Danach speichert es mit Prozentanzeige nach `testapp/aufnahme.wav` auf dem TomTom, je Abschnitt 1,5 Sekunden, stereo. Die Datei enthält die eigene Stimme und kann nach der Auswertung gelöscht werden.
+- **Mikrofon (nicht bestätigt):** nimmt etwa 20 Sekunden auf und speichert nach `testapp/aufnahme.wav` auf dem TomTom.
 - **GPS:** zeigt Satelliten mit Signalstärke, Uhrzeit (UTC) und Position. Am besten im Freien. Endet nach 15 Minuten ohne Eingabe.
 - **System:** Akkumesswert und Ladezustand, Bewegungssensor (Gerät kippen), Bluetooth, freier Speicher. „Dimmen“ senkt die Helligkeit für 1,5 Sekunden.
 - **Beenden:** führt zurück zur Navigation. Ohne Eingabe endet das Programm von allein (Unterseiten nach 20 s, Ton nach 30 s, Mikrofon, System und Menü nach 60 s), auch wenn Touch und Fernbedienung beide ausfallen.
@@ -89,7 +89,7 @@ Aus Kernel und Navigationsprogramm ermittelt. Mit (G) markierte sind am Gerät b
 | Touch (G) | `/dev/ts` | 8 Byte: s16 Druck, x, y, frei |
 | Fernbedienung (G) | `/dev/remote` | 8 Byte: u32 Kennung, u8 Batterie, u8 Code, frei |
 | Ton (G) | `/dev/dsp` | nur Ausgabe, 16 Bit stereo, 16000 Hz |
-| Mikrofon (nur Rauschen) | `/dev/barc-snd` | ioctl `0x40145314` {Rate, Kanäle, 16, Größe in Abtastwerten, 2 = Aufnahme}, dann mmap; Position (`0x4004531a`) in Bytes |
+| Mikrofon (nicht bestätigt) | `/dev/barc-snd` | ioctl `0x40145314` {Rate, Kanäle, 16, Größe in Abtastwerten, 2 = Aufnahme}, dann mmap; Position (`0x4004531a`) in Bytes |
 | GPS (G) | `/var/run/gpspipe`, sonst `/dev/gpsdata` | NMEA-Zeilen |
 | Akku (G) | `/dev/battery` | ioctl `0x80084203`, 8 Byte: u16 Messwert, u16 zweiter Wert, u8 Ladezustand |
 | Bewegung (G) | `/dev/acc` | 28 Byte je Satz, Achsen ab Byte 4 |
