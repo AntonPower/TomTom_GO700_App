@@ -1,0 +1,10 @@
+0 stillstand
+1000 touch 255 60 145
+1050 touch 0 60 145
+1500 touch 255 160 65
+1550 touch 0 160 65
+16000 shot weiter
+28000 shot fertig
+29000 key 1
+30000 touch 255 240 190
+30050 touch 0 240 190

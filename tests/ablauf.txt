@@ -1,0 +1,47 @@
+0 shot vorher
+900 shot menue
+1000 touch 255 60 55
+1050 touch 0 60 55
+1100 shot rot
+2000 key 10
+2050 shot gruen
+3000 touch 255 5 5
+3050 touch 0 5 5
+4000 key 1
+5000 key 1
+6000 key 1
+6050 shot balken
+7000 key 1
+7050 shot verlauf
+8000 key 1
+8050 shot gitter
+9000 key 1
+9100 shot menue2
+9200 key 4
+9300 key 10
+9400 touch 255 10 10
+9420 touch 255 100 60
+9440 touch 255 319 239
+9460 touch 0 319 239
+9500 shot touch
+10000 key 6
+10100 key 8
+10150 key 7
+10200 key 10
+10300 key 1
+10310 key 2
+10320 key 3
+10330 key 4
+10350 key 7
+10360 key 8
+10370 key 9
+10380 key 99
+10390 key 5
+10400 shot fern
+10600 key 6
+10700 shot fern2
+11000 touch 255 250 210
+11050 touch 0 250 210
+11100 touch 255 160 190
+11150 touch 0 160 190
+11500 shot ende

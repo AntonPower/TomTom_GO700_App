@@ -1,0 +1,7 @@
+Version|100|
+AppName|testapp|
+AppPath|/mnt/sdcard/testapp/|
+AppIconFile||
+AppMainTitle|Testprogramm|
+AppPort||
+COMMAND|CMD|start||Testprogramm|

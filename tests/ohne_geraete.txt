@@ -1,0 +1,23 @@
+0 ohne
+1000 touch 255 240 100
+1050 touch 0 240 100
+1500 touch 255 160 80
+1550 touch 0 160 80
+5000 shot ton_fehler
+5100 key 1
+6000 touch 255 60 145
+6050 touch 0 60 145
+6500 key 10
+7000 shot mik_fehler
+7100 key 1
+8000 touch 255 240 145
+8050 touch 0 240 145
+8500 shot gps_fehler
+8600 key 1
+9000 touch 255 60 190
+9050 touch 0 60 190
+9500 key 10
+12000 shot sys_fehler
+12100 key 1
+13000 touch 255 240 190
+13050 touch 0 240 190

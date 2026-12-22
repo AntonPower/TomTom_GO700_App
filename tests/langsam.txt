@@ -1,0 +1,10 @@
+0 langsam
+1000 touch 255 60 145
+1050 touch 0 60 145
+1500 touch 255 160 65
+1550 touch 0 160 65
+85000 shot fertig
+93000 shot danach
+94000 key 1
+95000 touch 255 240 190
+95050 touch 0 240 190

@@ -1,0 +1,10 @@
+0 watchdog
+1000 touch 255 240 55
+1020 touch 0 240 55
+1500 touch 255 100 100
+2500 touch 255 102 101
+3500 touch 255 101 100
+4600 touch 255 100 100
+4700 shot gehalten
+4800 touch 0 100 100
+0 quer

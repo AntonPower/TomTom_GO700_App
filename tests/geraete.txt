@@ -1,0 +1,42 @@
+900 shot menue
+1000 touch 255 240 100
+1050 touch 0 240 100
+1400 shot ton
+1500 touch 255 160 80
+1550 touch 0 160 80
+2000 shot ton_laeuft
+6000 shot ton_fertig
+6100 touch 255 60 150
+6150 touch 0 60 150
+7000 touch 255 60 145
+7050 touch 0 60 145
+7300 shot mik_start
+7500 touch 255 160 65
+7550 touch 0 160 65
+11000 shot mik_auf
+27600 shot mik_speichern
+28400 shot mik_wieder
+31200 shot mik_fertig
+31400 touch 255 100 145
+31450 touch 0 100 145
+31700 shot mik_andere
+33500 key 3
+35500 key 7
+36200 touch 255 240 145
+36250 touch 0 240 145
+37100 shot gps_suche
+45200 shot gps_fix
+45700 key 1
+46200 touch 255 60 190
+46250 touch 0 60 190
+47700 shot sys
+47800 touch 255 60 210
+47850 touch 0 60 210
+48400 shot sys_dim
+50200 shot sys_fertig
+50300 key 1
+51200 key 8
+51300 key 4
+51400 shot sel
+51700 touch 255 240 190
+51750 touch 0 240 190
