@@ -6,7 +6,7 @@ Eigene Programme auf dem TomTom GO 700 ausführen, einem älteren Navigationsger
 
 ![Menü, Ton, Mikrofon, GPS und System](docs/screenshots.png)
 
-*Bilder aus dem Simulator, Version 6. Die Messwerte und die Position sind erfunden;.*
+*Bilder aus dem Simulator, Version 6. Die Messwerte und die Position sind erfunden.*
 
 ## Das Gerät
 
@@ -51,6 +51,8 @@ Kabel abziehen, TomTom starten, auf die Karte tippen, im Hauptmenü zur letzten 
 - **Beenden:** führt zurück zur Navigation. Ohne Eingabe endet das Programm von allein (Unterseiten nach 20 s, Ton nach 30 s, Mikrofon, System und Menü nach 60 s), auch wenn Touch und Fernbedienung beide ausfallen.
 
 Beim Beenden schreibt das Programm die Ergebnisse nach `testapp/ergebnis.txt` auf dem TomTom. Die Position steht nicht darin, nur ob eine gefunden wurde.
+
+Fehlernummern bei Ton und Mikrofon: Tausender = Schritt (1 Start, 2 Wiedergabe, 3 Mikrofon öffnen, 4 Puffer, 5 Einblenden, 6 Aufnahme starten, 7 Position, 8 Datei anlegen, 9 Datei schreiben), Rest = Linux-Fehlernummer.
 
 ## Knopfcodes
 
